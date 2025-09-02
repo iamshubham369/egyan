@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-GYAN - Your One Stop Destination for Course e-Books</title>
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header with Navigation -->
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="E-GYAN Logo" id="logo">
+            <h1>E-GYAN</h1>
+        </div>
+
+        <!-- Navigation -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hamburger Menu Button -->
+        <div class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('active')">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero Section with Tagline -->
+    <section class="hero">
+        <h2>Welcome to E-GYAN</h2>
+        <p>Your one stop destination for your course e-books</p>
+    </section>
+
+    <!-- Branches Section -->
+    <section class="branches">
+        <h3>Select Your Course Branch</h3>
+        <div class="branch-container">
+            <!-- Engineering -->
+            <div class="branch">
+                <h4><a href="courses.html#engineering">Engineering</a></h4>
+                <p>Explore e-books for various engineering branches</p>
+            </div>
+            <!-- Pharmacy -->
+            <div class="branch">
+                <h4><a href="courses.html#pharmacy">Pharmacy</a></h4>
+                <p>Explore e-books for Pharmacy courses</p>
+            </div>
+            <!-- BSc -->
+            <div class="branch">
+                <h4><a href="courses.html#bsc">BSc</a></h4>
+                <p>Explore e-books for BSc courses</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

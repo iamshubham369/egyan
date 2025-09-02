@@ -1,0 +1,408 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #8bbbeb;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    width: 70px; /* Adjusted logo size */
+    height: auto;
+    margin-right: 15px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: rgb(30, 15, 80);
+    font-weight: bold;
+}
+
+/* ===== NAVBAR ===== */
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 8px 15px;
+    transition: background-color 0.3s ease;
+}
+
+header nav a:hover {
+    background-color: #34495e;
+    border-radius: 5px;
+}
+
+/* ===== HAMBURGER MENU ===== */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #3498db;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* Branches Section */
+.branches {
+    text-align: center;
+    margin: 60px 0;
+}
+
+.branches h3 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.branches h4 a {
+    text-decoration: none;
+    color: black;
+}
+
+.branch-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.branch {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.branch h4 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.branch:hover {
+    transform: scale(1.05);
+    background-color: #3498db;
+    color: white;
+}
+
+.branch:hover h4 {
+    color: white;
+}
+
+/* Course Section */
+section {
+    flex: 1;
+    padding: 40px 20px;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+section h3 {
+    font-size: 2rem;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.course {
+    background-color: white;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.course h4 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.course p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.course a {
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.course a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: row;
+    }
+
+    /* Hide nav by default */
+    header nav ul {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: #8bbbeb;
+        flex-direction: column;
+        width: 200px;
+        text-align: center;
+        padding: 10px;
+        display: none;
+    }
+
+    header nav ul.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .branch-container {
+        flex-direction: column;
+    }
+
+    .branch {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .branch-container {
+        gap: 20px;
+    }
+
+    .branch {
+        width: 90%;
+    }
+}
+
+/* Contact Us Section */
+.contact-us {
+    padding: 40px;
+    background-color: #f4f6f8;
+}
+
+.contact-us h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.contact-us p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.contact-us .form-group {
+    margin-bottom: 20px;
+}
+
+.contact-us label {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.contact-us input,
+.contact-us textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.contact-us button {
+    background-color: #e74c3c;
+    color: white;
+    font-size: 1.1rem;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-us button:hover {
+    background-color: #c0392b;
+}
+
+.contact-us h3 {
+    font-size: 1.8rem;
+    margin-top: 40px;
+}
+
+.contact-us ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.contact-us ul li {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.contact-us .social-links {
+    margin-top: 20px;
+}
+
+.contact-us .social-links a {
+    font-size: 1.2rem;
+    margin-right: 15px;
+    color: #2c3e50;
+    text-decoration: none;
+}
+
+.contact-us .social-links a:hover {
+    text-decoration: underline;
+}
+
+/* About Us Section */
+.about-us {
+    padding: 40px;
+    background-color: #f4f6f8;
+}
+
+.about-us h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.about-us p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #34495e;
+}
+
+.about-us h3 {
+    font-size: 1.8rem;
+    margin-top: 40px;
+    color: #2c3e50;
+}
+
+.about-us ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.about-us ul li {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #34495e;
+}
+
+.about-us ul li strong {
+    color: #e74c3c;
+}
+
+/* Styling for the Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer a {
+    color: #ecf0f1;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
